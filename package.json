@@ -1,0 +1,15 @@
+{
+  "name": "cctns-case-operations-demonstrator",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "python3 -m http.server 5173 --bind 127.0.0.1",
+    "test": "node tests/domain.test.js && node tests/store.test.js",
+    "test:browser": "node tests/browser-smoke.mjs",
+    "check": "node --check src/domain.js && node --check src/store.js && node --check src/ui.js && node --check src/feedback.js && node --check src/views.js && node --check src/app.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
